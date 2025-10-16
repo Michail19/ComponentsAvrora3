@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.Components
+Exec=/usr/bin/ru.template.Components
+Name=Models
+Name[ru]=Модели
+
+[X-Application]
+Permissions=
+OrganizationName=ru.template
+ApplicationName=Components
+ExecDBus=/usr/bin/ru.template.Components
